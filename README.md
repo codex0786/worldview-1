@@ -75,44 +75,6 @@ worldview/
     └── globals.css              # Global styles + CSS variables
 ```
 
----
-
-## 🗺️ Roadmap
-
-### Phase 1 ✅ — Air Traffic
-- [x] CesiumJS globe with terrain
-- [x] OpenSky real-time aircraft
-- [x] Click-to-inspect panel
-- [x] Emergency squawk detection
-- [x] Layer toggle system
-
-### Phase 2 — Satellite Orbits
-- [ ] CelesTrak TLE data integration
-- [ ] satellite.js SGP4 propagation
-- [ ] Animated orbital paths
-- [ ] ISS live tracking
-- [ ] LEO constellation visualization (Starlink, OneWeb)
-
-### Phase 3 — Maritime AIS
-- [ ] AISHub WebSocket integration
-- [ ] Ship type classification
-- [ ] Port + shipping lane overlays
-- [ ] Dark vessel detection (AIS off)
-
-### Phase 4 — Global CCTV
-- [ ] EarthCam public API
-- [ ] Windy webcams aggregation
-- [ ] HLS stream embed modal
-- [ ] Camera cluster management
-
-### Phase 5 — Intelligence Layer
-- [ ] Anomaly detection (ML)
-- [ ] Geofence alerts
-- [ ] Cross-layer correlation
-- [ ] Historical playback
-- [ ] Export / share view
-
----
 
 ## ⚠️ Notes on Military Aircraft
 
